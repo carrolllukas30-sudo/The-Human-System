@@ -1,1 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Human Systems Lab</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --panel: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      padding: 4rem 1.5rem 3rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { margin: 0 0 .5rem; font-size: 2.5rem; letter-spacing: -0.02em; }
+    header p { margin: 0; color: var(--muted); font-size: 1.1rem; }
+    main { max-width: 900px; margin: 0 auto; padding: 3rem 1.5rem; }
+    h2 { font-size: 1.4rem; margin-top: 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+    .card h3 { margin: 0 0 .4rem; font-size: 1.05rem; color: var(--accent); }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      font-size: .9rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Human Systems Lab</h1>
+    <p>Interactive biomedical education — from molecules to mechanisms.</p>
+  </header>
+
+  <main>
+    <h2>What this is</h2>
+    <p>
+      An interactive learning environment for advanced human biology. Instead of
+      watching passively, you manipulate the variables yourself and watch the
+      physiology respond.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Cardiovascular</h3>
+        <p>Pressure–volume loops, cardiac output, vascular resistance.</p>
+      </div>
+      <div class="card">
+        <h3>Neurophysiology</h3>
+        <p>Membrane potentials, action potential propagation.</p>
+      </div>
+      <div class="card">
+        <h3>Clinical Links</h3>
+        <p>How each mechanism breaks down in disease.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Human Systems Lab · built by students, free for everyone
+  </footer>
+
+</body>
+</html>
 
